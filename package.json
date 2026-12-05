@@ -1,6 +1,7 @@
 {
   "name": "babel-plugin-nice-react-component-name",
   "version": "1.0.0",
+  "author": "Alex Grad <git@grad.dev> (https://grad.dev)",
   "license": "MIT",
   "main": "lib/index.js",
   "types": "lib/index.d.ts",
